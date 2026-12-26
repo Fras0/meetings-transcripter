@@ -112,15 +112,6 @@ def good(segment):
     return True
 
 
-def to_text(model, audio, language="ar"):
-    """Short piece of live audio -> text."""
-    if language == "auto":
-        language = pick_language(model, audio)
-    segments, _ = model.transcribe(audio, condition_on_previous_text=False,
-                                   **options(language))
-    return " ".join(s.text.strip() for s in segments if good(s))
-
-
 def transcribe_long(model, audio, language="ar"):
     """Whole recording -> good segments (with context between sentences)."""
     if language == "auto":
