@@ -1,0 +1,10 @@
+# Words the model should spell correctly: names of people, clients,
+# products, and technical terms. One per line. Lines starting with # are ignored.
+# Keep it short (about 30 words max). Write each word the way you want it written.
+meeting
+deadline
+API
+deployment
+sprint
+backend
+frontend

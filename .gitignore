@@ -1,0 +1,57 @@
+# Downloaded Whisper models & Hugging Face cache
+models/
+model.txt
+
+# Recorded meetings, transcripts, and comparison outputs
+transcripts/
+compare_*.txt
+
+# Local audio/video files and archives
+*.wav
+*.mp3
+*.m4a
+*.mp4
+*.mkv
+*.ogg
+*.flac
+*.zip
+*.tar.gz
+*.7z
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments & uv
+.venv/
+venv/
+env/
+ENV/
+.uv-cache/
+
+# Environment variables & secrets
+.env
+.env.*
+!.env.example
+
+# IDE / Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Logs & temporary files
+*.log
+*.tmp
